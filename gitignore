@@ -1,0 +1,38 @@
+# Python cache and build files
+__pycache__/
+*.py[cod]
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Logs and runtime files
+*.log
+*.tmp
+*.pid
+nohup.out
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor and IDE settings
+.vscode/
+.idea/
+*.swp
+
+# Output files
+devices.csv
+netwatcher.log
+
+# Backup files
+*~
+*.bak
